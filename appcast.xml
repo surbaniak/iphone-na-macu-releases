@@ -6,14 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/surbaniak/iphone-na-macu-releases</link>
     <description>Podpisane aktualizacje iPhone na Macu</description>
     <item>
-      <title>iPhone na Macu 3.0.0</title>
-      <pubDate>Sun, 20 Dec 2026 02:02:40 +0000</pubDate>
-      <description>&lt;h3&gt;iPhone na Macu 3.0.0&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Włącz tryb rolek przyciskiem ↑↓ na pasku. Strzałka w dół przechodzi do następnego filmu, a w górę wraca do poprzedniego. Spacja stuka w środek ekranu, by wstrzymać lub wznowić odtwarzanie w aplikacjach obsługujących ten gest.&lt;/li&gt;&lt;li&gt;Kliknij głośnik, aby osobno sterować odsłuchem na Macu i głośnością iPhone’a. Podczas odtwarzania możesz wyciszyć telefon i nadal słuchać na Macu.&lt;/li&gt;&lt;li&gt;Nowy pasek grupuje przyciski nawigacji, odtwarzania i połączenia. Biały łuk w prawym dolnym rogu pozwala zmieniać rozmiar okna.&lt;/li&gt;&lt;li&gt;Usunęliśmy opóźnienie obsługi pierwszego gestu i poprawiliśmy zarządzanie pamięcią podczas długich sesji.&lt;/li&gt;&lt;/ul&gt;</description>
+      <title>iPhone na Macu 3.0.1</title>
+      <pubDate>Sun, 20 Dec 2026 02:18:09 +0000</pubDate>
+      <description>&lt;h3&gt;iPhone na Macu 3.0.1&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Menu dźwięku otwiera się pod ikoną głośnika w pionie, w poziomie i przy małym oknie. Sekcje Mac i iPhone zachowują swoje funkcje.&lt;/li&gt;&lt;li&gt;Opis zmiany rozmiaru okna wskazuje teraz biały uchwyt w prawym dolnym rogu.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Jeśli przechodzisz z wersji 2, poznaj też tryb rolek. Klawisze ↑ i ↓ zmieniają film, a spacja stuka w środek ekranu. Tryb przełączysz przyciskiem ↑↓ lub skrótem ⇧⌘R.&lt;/p&gt;</description>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/surbaniak/iphone-na-macu-releases/releases/download/v3.0.0/iPhone-na-Macu-3.0.0-update.zip" length="4926261" type="application/octet-stream" sparkle:version="38" sparkle:shortVersionString="3.0.0" sparkle:edSignature="xne2l5Ms5S61Wjn3bLUsERPpAb1ZN6cUONoDok0QREinXuYZpll2N0+pGaP4mEpp+pnfSZ5FPa/C/EYscYgWAg=="></enclosure>
+      <enclosure url="https://github.com/surbaniak/iphone-na-macu-releases/releases/download/v3.0.1/iPhone-na-Macu-3.0.1-update.zip" length="4926353" type="application/octet-stream" sparkle:version="39" sparkle:shortVersionString="3.0.1" sparkle:edSignature="LgJl/+QyuMDAVMZSGcW5/5UhlksUJDHqkUdN/yAMevgTWTgUKBe7kquaJxpFAaQ/myBSelFkTBdpt/7IAm2UBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MoEKeycTDXVfi6xlN/L0doaerP+opzvrDS94BIFCq9z6FkkXouuXh3XsEFh2pQkk7JXQiuglaGuBZLuPJlGyDQ==
-length: 1968
+edSignature: b7POSOpnx+JnK3O97FTPlfv+UPxuj1ZS3n5DMhcM9xwbzTH9HgUGeLWw7omDLYpgYZJtcTrP5H4WQOQfhqKQAw==
+length: 1693
 -->
